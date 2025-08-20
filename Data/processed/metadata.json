@@ -1,0 +1,43 @@
+{
+  "dataset_info": {
+    "total_files": 1440,
+    "num_features": 15,
+    "feature_names": [
+      "mfcc_1",
+      "mfcc_2",
+      "mfcc_3",
+      "mfcc_4",
+      "mfcc_5",
+      "mfcc_6",
+      "mfcc_7",
+      "mfcc_8",
+      "mfcc_9",
+      "mfcc_10",
+      "mfcc_11",
+      "mfcc_12",
+      "mfcc_13",
+      "pitch",
+      "energy"
+    ],
+    "emotion_labels": [
+      "neutral",
+      "calm",
+      "happy",
+      "sad",
+      "angry",
+      "fearful",
+      "disgust",
+      "surprised"
+    ],
+    "emotion_distribution": {
+      "neutral": 96,
+      "calm": 192,
+      "happy": 192,
+      "sad": 192,
+      "angry": 192,
+      "fearful": 192,
+      "disgust": 192,
+      "surprised": 192
+    }
+  }
+}
